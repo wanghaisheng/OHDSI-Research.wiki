@@ -28,3 +28,53 @@ Throughput: One specific focus in the OHDSI ecosystem has been to support ‘evi
 Impact: Historically, observational research has been received with great skepticism, and with some good reason: the traditional paradigm of one researcher applying one analysis method to one database to address one question about one effect of one exposure on one outcome to (if the results seemed noteworthy enough) publish one finding has resulted in a corpus of observational literature that demonstrates substantial publication bias and p-hacking, and considerable susceptibility to systematic error due to confounding, measurement error and selection bias. Adopting the OMOP common data model and OHDSI toolkit offers the opportunity to chart a different course: to apply empirically-demonstrated scientific best practices to generate evidence and simultaneous produce an empirical evaluation of the quality of the evidence you’ve generated to prove to yourself and to others the degree of reliability and utility for meaningfully informing decision-making. Adoption also enables being part of a collective effort across an international network of researchers and data partners to improve health by empowering a community to collaboratively generate the evidence that promotes better health decisions and better care.
 
 Perhaps the more difficult question to answer is: why WOULDN’T you join the journey in adopting the OMOP CDM and OHDSI analytics?
+
+
+
+
+ [keesvanbochove] 	keesvanbochove
+October 27
+
+Impressive pitch for adopting OMOP CDM, @ericaVoss and @Patrick_Ryan. Very well stated. I would add that beyond the value for organizations to adopt OMOP CDM, there is also significant societal value in the work that is done in the OHDSI community. This goes both for the fundamental research done in OHDSI on large-scale evidence generation and the appropriate statistical approaches for this, as well as for the standardization of representing medical history from many different medical data sources.
+
+I know this is a strong claim, but I’ve observed that both for Precision Medicine as well as for Value Based Health Care, topics is which significant societal investments are being made in OECD countries (see e.g. the WEF reports on both topics), a key challenge that is consistently cited is evidence generation and the availability of standardized clinical data for that purpose. Even though some of the current data sources we have on health outcomes such as billing are far from ideal for this purpose, it is the only data we currently have at scale and longitudinally for most countries in the world. And OHDSI is by far the most comprehensive approach I’ve come across to address both the statistics as well as the data integration challenges attached with large-scale evidence generation from observational data. For Value Based Healthcare in particular, using historical data as context for defining new patient-centric outcomes is key (and I look forward to working on that further together with ICHOM in the upcoming IMI EHDEN project!).
+
+Lastly, the societal relevance I care most about personally, is the contribution of OHDSI to open science. I think there have been few demonstrations of a global open science community in action as powerful as the evidence generation carried out during the last OHDSI Symposium in Washington. @jennareps, reporters should be all over you to write about that!
+
+To cite from the recent National Academies of Sciences report “Open Science By Design: Realizing a Vision for 21st Century Research” (https://doi.org/10.17226/25116), the benefits of open science are:
+
+    Rigor and reliability
+    Ability to address new questions
+    Faster and more inclusive dissemination of knowledge
+    Broader participation in research
+    Effective use of resources
+    Improved performance of research tasks
+    Open publication for public benefit
+
+Think about it. Through the OHDSI open source tools and algorithms, the many community meetings and TCs, the wiki with the network studies and research protocols, interactive publications such as howoften.org, (and http://data.ohdsi.org/LegendMedCentral/ :slight_smile: etc.), and enabled by the OMOP CDM, the OHDSI community realizes literally ALL of those benefits!
+
+
+ [Steyerberg] 	Steyerberg Ewout Steyerberg
+October 27
+
+Great points and very well stated. As a classically trained methodologist I agree with many points and remain struggling with some issues.
+
+What type of questions can be addressed well, and which can be addressed less well with observational data, even if handled as carefully and delicately as in the OHDSI context? Specifically, what questions related to Value-Based Health Care (VBHC, as rightly brought up by @keesvanbochove) can be addressed with OHDSI?
+
+I like point 6 by ericaVoss “You truly know your data if you convert it to the CDM.” I guess this may work positively, but also have a downside; if some data have not been recorded, it is not there? For example, if VBHC focuses on patient experience recorded with a specific questionnaire, it may simply not be available? That would hamper a historical comparison is proposed by @keesvanbochove: “For Value Based Healthcare in particular, using historical data as context for defining new patient-centric outcomes is key.”
+
+I also like the points made by @Patrick_Ryan. He restates point 6 as: “Quality: the process of data standardization to the OMOP CDM forces greater understanding of the source data, and explicit decision-making about how to reconcile poor quality data.” Poor quality data then remains an underlying problem I fear. And yes: “A major challenge facing observational research is that the journey from source data to evidence is an arduous one”. Indeed there is hope: “if you adopt the OHDSI framework, then there is a clear path to produce a fully-specified design for an analysis, whether it be clinical characterization, population-level effect estimation, or patient-level prediction.”
+Agree, although these 3 types of questions might be ordered differently, since there is increasing difficulty in claiming to have evidence for
+
+    descriptive questions (relatively easy)
+    prediction (a bit harder)
+    causal effects (very hard)
+
+@Patrick_Ryan makes another sharp observation: “Historically, observational research has been received with great skepticism, and with some good reason: the traditional paradigm of one researcher applying one analysis method to one database to address one question about one effect of one exposure on one outcome to (if the results seemed noteworthy enough) publish one finding has resulted in a corpus of observational literature that demonstrates substantial publication bias and p-hacking, and considerable susceptibility to systematic error due to confounding, measurement error and selection bias.” This may all be true, but leaves open what fundamental limitations remain even with the open science culture and other positive aspects of the OHDSI initiative. We may all agree on a laudable aim such as “improve health by empowering a community to collaboratively generate the evidence that promotes better health decisions and better care.”
+
+The key question to me is: what counts as evidence? This obviously depends on the type of research question, where descriptive questions can more readily be answered than causal questions.
+
+The final question by @Patrick_Ryan is again food for thought: “why WOULDN’T you join the journey in adopting the OMOP CDM and OHDSI analytics?” The answer may be that you have a research agenda that cannot be reliable addressed in this framework; perhaps simply because the data are not there, or are of poor quality. Or the relevant comparison cannot be made. So, my tentative conclusion is that the fundamental limitations are not in the analytics, where classical statistics as well as machine learning may have a role, but in the underlying data. The available data relate to the study design, which may often not be explicit in routinely collected data. This is in contrast to data collected specifically in a research context, with the explicit goal to generate specific evidence, e.g. on treatment effectiveness.
+
+These limitations in available data related to an explicit study design will also limit us in addressing some of the many potential VBHC questions. I look forward to seeing more and more examples of research projects in the OHDSI context, such that we can learn where the limits are, and where the greatest benefits. Keep up the good work!
+
